@@ -2,7 +2,7 @@
 
 A browser-based personal study tracker. Log study sessions, set a weekly hours goal, see which subjects are neglected or weak, and get smart revision alerts. Includes a "Calm corner" with guided breathing and 100 motivational quotes.
 
-**Live demo:** _add your GitHub Pages link here_
+**Live demo:** https://danish-jaiswal.github.io/DANISH-JAISWAL-IAIB-2026/
 
 ## Features
 
